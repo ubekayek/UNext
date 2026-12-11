@@ -1,0 +1,19 @@
+# Build output
+out/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# JVM crash / replay logs
+hs_err_pid*.log
+replay_pid*.log
+
+# Other IDEs / OS
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+.DS_Store
